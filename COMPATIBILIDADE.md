@@ -9,6 +9,3 @@
 Seu app não está aqui ou parou de funcionar? · Missing or broken? · ¿No está o dejó de funcionar? → [**Reportar · Report · Reportar**](https://github.com/bahlucas-devops/veu-suporte/issues/new?template=3-app_compat.yml)
 
 _Nenhum relato ainda. · No reports yet. · Sin reportes todavía._
-
----
-_Legenda · Legend · Leyenda:_ 
