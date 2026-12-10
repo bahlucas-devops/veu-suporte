@@ -65,7 +65,7 @@ jobs:
               md += `| | App | Pacote · Package | Versão do app · App version | Véu | Relato · Report | Atualizado · Updated |\n|:-:|---|---|---|---|---|---|\n`;
               for (const r of list) md += `| ${r.st[0]} | **${esc(r.app)}** | \`${esc(r.pkg)}\` | ${esc(r.appv) || '—'} | ${esc(r.veu) || '—'} | [#${r.num}](${r.url}) | ${r.updated} |\n`;
             }
-            md += `\n---\n_Legenda · Legend · Leyenda:_ ` + ['✅', '🟢', '🛠️', '🔍', '❌'].map(k => {
+            if (list.length) md += `\n---\n_Legenda · Legend · Leyenda:_ ` + ['✅', '🟢', '🛠️', '🔍', '❌'].map(k => {
               const r = list.find(x => x.st[0] === k); return r ? `${k} ${r.st[1]}` : null; }).filter(Boolean).join(' · ') + '\n';
             const prev = fs.existsSync('COMPATIBILIDADE.md') ? fs.readFileSync('COMPATIBILIDADE.md', 'utf8') : '';
             if (prev === md) { core.info('no changes'); return; }
