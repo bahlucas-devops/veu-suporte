@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: 📋 Apps compatíveis · Compatible apps · Apps compatibles
+    url: https://github.com/bahlucas-devops/veu-suporte/blob/main/COMPATIBILIDADE.md
+    about: Veja antes se o seu app já funciona. · Check if your app already works. · Mira si tu app ya funciona.
   - name: 💬 Dúvidas e conversa · Questions & chat · Preguntas
     url: https://github.com/bahlucas-devops/veu-suporte/discussions
     about: Dúvidas gerais, dicas e conversa com a comunidade. · General questions, tips and community chat. · Preguntas generales y comunidad.

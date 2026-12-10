@@ -1,0 +1,82 @@
+name: Compatibility page
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  issues:
+    types: [opened, closed, reopened, labeled, unlabeled, edited]
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: read
+concurrency:
+  group: compat-page
+  cancel-in-progress: false
+jobs:
+  build:
+    if: ${{ github.event_name != 'issues' || contains(github.event.issue.labels.*.name, 'compatibilidade') }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const { owner, repo } = context.repo;
+            const issues = (await github.paginate(github.rest.issues.listForRepo,
+              { owner, repo, state: 'all', labels: 'compatibilidade', per_page: 100 }))
+              .filter(i => !i.pull_request);
+            const field = (body, needle) => {
+              const m = (body || '').match(new RegExp('###[^\\n]*' + needle + '[^\\n]*\\n+([\\s\\S]*?)(?=\\n###|$)', 'i'));
+              const v = m ? m[1].trim() : '';
+              return v === '_No response_' ? '' : v.split('\n')[0].trim();
+            };
+            const esc = s => String(s || '').replace(/\|/g, '\\|').replace(/[<>]/g, '');
+            const pkgOf = s => (s.match(/id=([\w.]+)/) || s.match(/\b([a-z][\w]*(?:\.[\w]+){1,})\b/i) || [,''])[1];
+            const status = i => {
+              const n = i.labels.map(l => l.name);
+              if (i.state === 'closed' && (i.state_reason === 'not_planned' || n.includes('não-planejado'))) return ['❌', 'Não suportado · Not supported · No compatible'];
+              if (n.includes('duplicado')) return null;
+              if (i.state === 'closed') return ['✅', 'Funciona · Works · Funciona'];
+              if (n.includes('corrigido-próxima')) return ['🟢', 'Corrigido na próxima versão · Fixed next release · Corregido en la próxima'];
+              if (n.includes('em-andamento') || n.includes('confirmado')) return ['🛠️', 'Em correção · Being fixed · En corrección'];
+              return ['🔍', 'Em análise · Under review · En revisión'];
+            };
+            // one row per package, newest report wins
+            const rows = new Map();
+            for (const i of issues.sort((a, b) => new Date(a.updated_at) - new Date(b.updated_at))) {
+              const st = status(i); if (!st) continue;
+              const app = field(i.body, 'Nome do app') || i.title.replace(/^\[Compat\]\s*/, '');
+              const pkg = pkgOf(field(i.body, 'Play Store')) || app.toLowerCase();
+              rows.set(pkg, { app, pkg, st, appv: field(i.body, 'Versão do app'), veu: field(i.body, 'Versão do Véu'),
+                url: i.html_url, num: i.number, updated: i.updated_at.slice(0, 10) });
+            }
+            const order = { '✅': 0, '🟢': 1, '🛠️': 2, '🔍': 3, '❌': 4 };
+            const list = [...rows.values()].sort((a, b) => order[a.st[0]] - order[b.st[0]] || a.app.localeCompare(b.app));
+            const count = k => list.filter(r => r.st[0] === k).length;
+            const base = `https://github.com/${owner}/${repo}`;
+            let md = `# 📱 Apps compatíveis · Compatible apps · Apps compatibles\n\n`;
+            md += `> Gerada automaticamente a partir dos relatos de compatibilidade. · Auto-generated from compatibility reports. · Generada automáticamente a partir de los reportes.\n\n`;
+            md += `| ✅ ${count('✅')} | 🟢 ${count('🟢')} | 🛠️ ${count('🛠️')} | 🔍 ${count('🔍')} | ❌ ${count('❌')} |\n|:-:|:-:|:-:|:-:|:-:|\n`;
+            md += `| Funciona · Works | Próxima versão · Next release | Em correção · Being fixed | Em análise · Reviewing | Não suportado · Unsupported |\n\n`;
+            md += `Seu app não está aqui ou parou de funcionar? · Missing or broken? · ¿No está o dejó de funcionar? → [**Reportar · Report · Reportar**](${base}/issues/new?template=3-app_compat.yml)\n\n`;
+            if (!list.length) {
+              md += `_Nenhum relato ainda. · No reports yet. · Sin reportes todavía._\n`;
+            } else {
+              md += `| | App | Pacote · Package | Versão do app · App version | Véu | Relato · Report | Atualizado · Updated |\n|:-:|---|---|---|---|---|---|\n`;
+              for (const r of list) md += `| ${r.st[0]} | **${esc(r.app)}** | \`${esc(r.pkg)}\` | ${esc(r.appv) || '—'} | ${esc(r.veu) || '—'} | [#${r.num}](${r.url}) | ${r.updated} |\n`;
+            }
+            md += `\n---\n_Legenda · Legend · Leyenda:_ ` + ['✅', '🟢', '🛠️', '🔍', '❌'].map(k => {
+              const r = list.find(x => x.st[0] === k); return r ? `${k} ${r.st[1]}` : null; }).filter(Boolean).join(' · ') + '\n';
+            const prev = fs.existsSync('COMPATIBILIDADE.md') ? fs.readFileSync('COMPATIBILIDADE.md', 'utf8') : '';
+            if (prev === md) { core.info('no changes'); return; }
+            fs.writeFileSync('COMPATIBILIDADE.md', md);
+            core.exportVariable('COMPAT_CHANGED', '1');
+      - name: Commit page
+        if: env.COMPAT_CHANGED == '1'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add COMPATIBILIDADE.md
+          git commit -m "Update compatibility page"
+          git pull --rebase origin main
+          git push

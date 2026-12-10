@@ -24,17 +24,18 @@
 | 📱 Um app detecta o root ou quebra | [Compatibilidade de app](https://github.com/bahlucas-devops/veu-suporte/issues/new?template=3-app_compat.yml) |
 | 🛠️ Travei na instalação | [Ajuda com instalação](https://github.com/bahlucas-devops/veu-suporte/issues/new?template=4-install_help.yml) |
 | 💬 Tirar dúvida | [Discussions](https://github.com/bahlucas-devops/veu-suporte/discussions) |
+| 📋 Ver apps que já funcionam | [Apps compatíveis](https://github.com/bahlucas-devops/veu-suporte/blob/main/COMPATIBILIDADE.md) |
 | 🔑 Licença, pagamento, conta | [Painel do cliente](https://dash.veuprivacidade.com.br) |
 
 > [!WARNING]
 > Nunca publique chave de licença, e-mail ou dados pessoais. Se escapar, o robô apaga sozinho.
 
 ### 🇺🇸 English
-[Bug report](https://github.com/bahlucas-devops/veu-suporte/issues/new?template=1-bug_report.yml) · [Feature request](https://github.com/bahlucas-devops/veu-suporte/issues/new?template=2-feature_request.yml) · [App compatibility](https://github.com/bahlucas-devops/veu-suporte/issues/new?template=3-app_compat.yml) · [Installation help](https://github.com/bahlucas-devops/veu-suporte/issues/new?template=4-install_help.yml) · [Discussions](https://github.com/bahlucas-devops/veu-suporte/discussions) · [Customer dashboard](https://dash.veuprivacidade.com.br)
+[Bug report](https://github.com/bahlucas-devops/veu-suporte/issues/new?template=1-bug_report.yml) · [Feature request](https://github.com/bahlucas-devops/veu-suporte/issues/new?template=2-feature_request.yml) · [App compatibility](https://github.com/bahlucas-devops/veu-suporte/issues/new?template=3-app_compat.yml) · [Installation help](https://github.com/bahlucas-devops/veu-suporte/issues/new?template=4-install_help.yml) · [Compatible apps](https://github.com/bahlucas-devops/veu-suporte/blob/main/COMPATIBILIDADE.md) · [Discussions](https://github.com/bahlucas-devops/veu-suporte/discussions) · [Customer dashboard](https://dash.veuprivacidade.com.br)
 
 Never post your license key or personal data. Upvote with 👍 what matters to you.
 
 ### 🇪🇸 Español
-[Reportar error](https://github.com/bahlucas-devops/veu-suporte/issues/new?template=1-bug_report.yml) · [Solicitar función](https://github.com/bahlucas-devops/veu-suporte/issues/new?template=2-feature_request.yml) · [Compatibilidad](https://github.com/bahlucas-devops/veu-suporte/issues/new?template=3-app_compat.yml) · [Ayuda con instalación](https://github.com/bahlucas-devops/veu-suporte/issues/new?template=4-install_help.yml) · [Discussions](https://github.com/bahlucas-devops/veu-suporte/discussions) · [Panel del cliente](https://dash.veuprivacidade.com.br)
+[Reportar error](https://github.com/bahlucas-devops/veu-suporte/issues/new?template=1-bug_report.yml) · [Solicitar función](https://github.com/bahlucas-devops/veu-suporte/issues/new?template=2-feature_request.yml) · [Compatibilidad](https://github.com/bahlucas-devops/veu-suporte/issues/new?template=3-app_compat.yml) · [Ayuda con instalación](https://github.com/bahlucas-devops/veu-suporte/issues/new?template=4-install_help.yml) · [Apps compatibles](https://github.com/bahlucas-devops/veu-suporte/blob/main/COMPATIBILIDADE.md) · [Discussions](https://github.com/bahlucas-devops/veu-suporte/discussions) · [Panel del cliente](https://dash.veuprivacidade.com.br)
 
 Nunca publiques tu clave de licencia ni datos personales. Vota con 👍 lo que te importa.
