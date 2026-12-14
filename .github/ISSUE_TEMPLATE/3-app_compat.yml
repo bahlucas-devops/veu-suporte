@@ -53,7 +53,7 @@ body:
     attributes:
       label: 📦 Versão do Véu · Véu version · Versión de Véu
       description: Configurações › Sobre · Settings › About · Ajustes › Acerca de
-      placeholder: "1.0.38"
+      placeholder: "1.0.39"
     validations:
       required: true
   - type: input
