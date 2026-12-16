@@ -1,11 +1,11 @@
 blank_issues_enabled: false
 contact_links:
-  - name: 📋 Apps compatíveis · Compatible apps · Apps compatibles
+  - name: 📋 Compatible apps · Apps compatíveis · Apps compatibles
     url: https://github.com/bahlucas-devops/veu-suporte/blob/main/COMPATIBILIDADE.md
-    about: Veja antes se o seu app já funciona. · Check if your app already works. · Mira si tu app ya funciona.
-  - name: 💬 Dúvidas e conversa · Questions & chat · Preguntas
+    about: Check if your app already works. · Veja antes se o seu app já funciona. · Mira si tu app ya funciona.
+  - name: 💬 Questions & chat · Dúvidas e conversa · Preguntas
     url: https://github.com/bahlucas-devops/veu-suporte/discussions
-    about: Dúvidas gerais, dicas e conversa com a comunidade. · General questions, tips and community chat. · Preguntas generales y comunidad.
-  - name: 🔑 Licença, pagamento e conta · License, payment & account · Licencia y pago
+    about: General questions, tips and community chat. · Dúvidas gerais, dicas e conversa com a comunidade. · Preguntas generales y comunidad.
+  - name: 🔑 License, payment & account · Licença, pagamento e conta · Licencia y pago
     url: https://dash.veuprivacidade.com.br
-    about: Resolva no painel do cliente, nunca em público. · Handle it in the customer dashboard, never in public. · Resuélvelo en el panel del cliente, nunca en público.
+    about: Handle it in the customer dashboard, never in public. · Resolva no painel do cliente, nunca em público. · Resuélvelo en el panel del cliente, nunca en público.

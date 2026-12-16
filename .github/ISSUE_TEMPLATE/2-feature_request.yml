@@ -1,71 +1,71 @@
-name: ✨ Solicitar funcionalidade · Feature request · Solicitar función
-description: Sugira uma ideia ou melhoria. · Suggest an idea or improvement. · Sugiere una idea o mejora.
+name: ✨ Feature request · Solicitar funcionalidade · Solicitar función
+description: Suggest an idea or improvement. · Sugira uma ideia ou melhoria. · Sugiere una idea o mejora.
 title: "[Ideia] "
 labels: ["funcionalidade"]
 body:
   - type: markdown
     attributes:
       value: |
-        ![Véu · Ideia](https://raw.githubusercontent.com/bahlucas-devops/veu-suporte/HEAD/.github/assets/banner-ideia.png)
+        ![Véu · Feature request](https://raw.githubusercontent.com/bahlucas-devops/veu-suporte/HEAD/.github/assets/banner-ideia.png)
 
         > [!TIP]
-        > Ideias com mais 👍 sobem na fila. Vote nas que você também quer!
         > Ideas with more 👍 move up the queue. Vote for the ones you want too!
+        > Ideias com mais 👍 sobem na fila. Vote nas que você também quer!
         > Las ideas con más 👍 suben en la cola. ¡Vota por las que quieras!
   - type: dropdown
     id: lang
     attributes:
-      label: 🌐 Idioma · Language · Idioma
-      description: Respondemos no idioma escolhido. · We reply in the chosen language. · Respondemos en el idioma elegido.
+      label: 🌐 Language · Idioma · Idioma
+      description: We reply in the chosen language. · Respondemos no idioma escolhido. · Respondemos en el idioma elegido.
       options:
-        - Português
         - English
+        - Português
         - Español
     validations:
       required: true
   - type: dropdown
     id: area
     attributes:
-      label: 🗂️ Área · Area · Área
+      label: 🗂️ Area · Área · Área
       options:
-        - Privacidade · Privacy · Privacidad
-        - Ocultação de root · Root hiding · Ocultación de root
-        - Interface do app · App UI · Interfaz
-        - Compatibilidade com apps · App compatibility · Compatibilidad
-        - Licença e painel · License & dashboard · Licencia y panel
-        - Bot e canal do Telegram · Telegram bot & channel · Bot y canal de Telegram
-        - Outro · Other · Otro
+        - Privacy · Privacidade · Privacidad
+        - Root hiding · Ocultação de root · Ocultación de root
+        - App UI · Interface do app · Interfaz
+        - App compatibility · Compatibilidade com apps · Compatibilidad
+        - License & dashboard · Licença e painel · Licencia y panel
+        - Telegram bot & channel · Bot e canal do Telegram · Bot y canal de Telegram
+        - Other · Outro · Otro
     validations:
       required: true
   - type: textarea
     id: problem
     attributes:
-      label: 🤔 Qual problema isso resolve? · What problem does it solve? · ¿Qué problema resuelve?
-      placeholder: 'Ex.: "Fico frustrado quando..." · E.g. "I get frustrated when..." · Ej.: "Me frustra cuando..."'
+      label: 🤔 What problem does it solve? · Qual problema isso resolve? · ¿Qué problema resuelve?
+      placeholder: 'E.g. "I get frustrated when..." · Ex.: "Fico frustrado quando..." · Ej.: "Me frustra cuando..."'
     validations:
       required: true
   - type: textarea
     id: solution
     attributes:
-      label: 💡 Como você imagina a solução? · Your proposed solution · Tu solución ideal
+      label: 💡 Your proposed solution · Como você imagina a solução? · Tu solución ideal
     validations:
       required: true
   - type: textarea
     id: alternatives
     attributes:
-      label: 🔀 Alternativas que você já tentou · Alternatives tried · Alternativas probadas
+      label: 🔀 Alternatives tried · Alternativas que você já tentou · Alternativas probadas
   - type: dropdown
     id: importance
     attributes:
-      label: 🔥 Importância · Importance · Importancia
+      label: 🔥 Importance · Importância · Importancia
       options:
-        - Seria legal · Nice to have · Estaría bien
-        - Importante · Important · Importante
-        - Essencial pro meu uso · Essential for me · Esencial para mí
+        - Nice to have · Seria legal · Estaría bien
+        - Important · Importante · Importante
+        - Essential for me · Essencial pro meu uso · Esencial para mí
     validations:
       required: true
   - type: textarea
     id: extra
     attributes:
-      label: 📎 Algo mais? · Anything else? · ¿Algo más?
-      description: Prints, exemplos de outros apps, links. · Screenshots, examples, links. · Capturas, ejemplos, enlaces.
+      label: 📎 Anything else? · Algo mais? · ¿Algo más?
+      description: Screenshots, examples, links. · Prints, exemplos de outros apps, links. · Capturas, ejemplos, enlaces.

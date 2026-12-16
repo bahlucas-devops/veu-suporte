@@ -1,7 +1,7 @@
-# Segurança · Security · Seguridad
-
-🇧🇷 Encontrou uma falha de segurança no Véu ou no servidor de licenças? **Não abra issue pública.** Use [Report a vulnerability](https://github.com/bahlucas-devops/veu-suporte/security/advisories/new): só a equipe vê.
+# Security · Segurança · Seguridad
 
 🇺🇸 Found a security issue in Véu or the license server? **Do not open a public issue.** Use [Report a vulnerability](https://github.com/bahlucas-devops/veu-suporte/security/advisories/new): only the team can see it.
+
+🇧🇷 Encontrou uma falha de segurança no Véu ou no servidor de licenças? **Não abra issue pública.** Use [Report a vulnerability](https://github.com/bahlucas-devops/veu-suporte/security/advisories/new): só a equipe vê.
 
 🇪🇸 ¿Encontraste un fallo de seguridad en Véu o en el servidor de licencias? **No abras un reporte público.** Usa [Report a vulnerability](https://github.com/bahlucas-devops/veu-suporte/security/advisories/new): solo el equipo lo ve.

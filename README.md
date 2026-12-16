@@ -1,93 +1,146 @@
+<a id="top"></a>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/bahlucas-devops/veu-suporte/main/.github/assets/banner-veu.png" alt="Véu · Suporte" width="100%">
+  <img src="https://raw.githubusercontent.com/bahlucas-devops/veu-suporte/main/.github/assets/banner-veu.png" alt="Véu Support" width="100%">
+</p>
+
+<h3 align="center">Your report shapes Véu.</h3>
+<p align="center"><sub>Seu relato molda o Véu · Tu reporte moldea Véu</sub></p>
+
+<p align="center">
+  <a href="https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest"><img src="https://img.shields.io/github/v/release/Xposed-Modules-Repo/io.github.bahlucas_devops.veu?style=for-the-badge&label=LATEST&labelColor=16161d&color=6c5ce7" alt="Latest release"></a>
+  <a href="https://github.com/bahlucas-devops/veu-suporte/issues"><img src="https://img.shields.io/github/issues/bahlucas-devops/veu-suporte?style=for-the-badge&label=OPEN%20REPORTS&labelColor=16161d&color=0984e3" alt="Open reports"></a>
+  <a href="https://github.com/bahlucas-devops/veu-suporte/issues?q=is%3Aissue+is%3Aclosed"><img src="https://img.shields.io/github/issues-closed/bahlucas-devops/veu-suporte?style=for-the-badge&label=SOLVED&labelColor=16161d&color=00b894" alt="Solved"></a>
 </p>
 
 <p align="center">
-  <b>Seu relato molda o Véu.</b> &nbsp;·&nbsp; <b>Your report shapes Véu.</b> &nbsp;·&nbsp; <b>Tu reporte moldea Véu.</b>
+  <a href="#english">English</a> &nbsp;·&nbsp; <a href="#português">Português</a> &nbsp;·&nbsp; <a href="#español">Español</a>
 </p>
-
-<p align="center">
-  <a href="https://github.com/bahlucas-devops/veu-suporte/issues/new?template=1-bug_report.yml"><img src="https://img.shields.io/badge/🐞_Reportar_bug-ef4444?style=for-the-badge" alt="Bug"></a>
-  <a href="https://github.com/bahlucas-devops/veu-suporte/issues/new?template=2-feature_request.yml"><img src="https://img.shields.io/badge/✨_Pedir_funcionalidade-a855f7?style=for-the-badge" alt="Ideia"></a>
-  <a href="https://github.com/bahlucas-devops/veu-suporte/issues/new?template=3-app_compat.yml"><img src="https://img.shields.io/badge/📱_Compatibilidade_de_app-eab308?style=for-the-badge" alt="Compat"></a>
-  <a href="https://github.com/bahlucas-devops/veu-suporte/issues/new?template=4-install_help.yml"><img src="https://img.shields.io/badge/🛠️_Ajuda_com_instalação-22c55e?style=for-the-badge" alt="Instalação"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/bahlucas-devops/veu-suporte/discussions"><img src="https://img.shields.io/badge/💬_Discussions-6366f1?style=for-the-badge" alt="Discussions"></a>
-  <a href="https://github.com/bahlucas-devops/veu-suporte/blob/main/COMPATIBILIDADE.md"><img src="https://img.shields.io/badge/📋_Apps_compatíveis-0ea5e9?style=for-the-badge" alt="Compatíveis"></a>
-  <a href="https://dash.veuprivacidade.com.br"><img src="https://img.shields.io/badge/🔑_Painel_do_cliente-111827?style=for-the-badge" alt="Painel"></a>
-</p>
-
-<p align="center"><sub>🇧🇷 Português &nbsp;·&nbsp; 🇺🇸 English &nbsp;·&nbsp; 🇪🇸 Español</sub></p>
 
 ---
 
-## ⚡ O que você precisa? · What do you need? · ¿Qué necesitas?
+<a id="english"></a>
+
+## 🧭 What do you need?
 
 <table>
   <tr>
-    <td align="center">🐞</td>
-    <td><b>Algo quebrou</b> · Something is broken · Algo se rompió</td>
-    <td><a href="https://github.com/bahlucas-devops/veu-suporte/issues/new?template=1-bug_report.yml"><b>Reportar bug · Report · Reportar</b></a></td>
+    <td align="center" width="56">🐞</td>
+    <td><b>Something is broken</b><br><sub>A feature fails, the app crashes or a setting doesn't stick.</sub></td>
+    <td align="center"><a href="https://github.com/bahlucas-devops/veu-suporte/issues/new?template=1-bug_report.yml"><img src="https://img.shields.io/badge/Report%20a%20bug-ef4444?style=for-the-badge" alt="Report a bug"></a></td>
   </tr>
   <tr>
     <td align="center">✨</td>
-    <td><b>Tenho uma ideia</b> · I have an idea · Tengo una idea</td>
-    <td><a href="https://github.com/bahlucas-devops/veu-suporte/issues/new?template=2-feature_request.yml"><b>Pedir funcionalidade · Request · Solicitar</b></a></td>
+    <td><b>I have an idea</b><br><sub>A new feature or something that could work better.</sub></td>
+    <td align="center"><a href="https://github.com/bahlucas-devops/veu-suporte/issues/new?template=2-feature_request.yml"><img src="https://img.shields.io/badge/Request%20a%20feature-a855f7?style=for-the-badge" alt="Request a feature"></a></td>
   </tr>
   <tr>
     <td align="center">📱</td>
-    <td><b>Um app detecta o root ou quebra</b> · An app detects root or breaks · Una app detecta root o falla</td>
-    <td><a href="https://github.com/bahlucas-devops/veu-suporte/issues/new?template=3-app_compat.yml"><b>Compatibilidade · Compatibility · Compatibilidad</b></a></td>
+    <td><b>An app detects root or breaks</b><br><sub>Banking, games, government, streaming…</sub></td>
+    <td align="center"><a href="https://github.com/bahlucas-devops/veu-suporte/issues/new?template=3-app_compat.yml"><img src="https://img.shields.io/badge/App%20compatibility-eab308?style=for-the-badge" alt="App compatibility"></a></td>
   </tr>
   <tr>
     <td align="center">🛠️</td>
-    <td><b>Travei na instalação</b> · Stuck installing · Me trabé instalando</td>
-    <td><a href="https://github.com/bahlucas-devops/veu-suporte/issues/new?template=4-install_help.yml"><b>Ajuda com instalação · Install help · Ayuda</b></a></td>
+    <td><b>Stuck installing</b><br><sub>APK, LSPosed, Zygisk, Véu Sistema or the Telegram step.</sub></td>
+    <td align="center"><a href="https://github.com/bahlucas-devops/veu-suporte/issues/new?template=4-install_help.yml"><img src="https://img.shields.io/badge/Install%20help-22c55e?style=for-the-badge" alt="Install help"></a></td>
   </tr>
   <tr>
     <td align="center">💬</td>
-    <td><b>Dúvida ou conversa</b> · A question or chat · Duda o charla</td>
-    <td><a href="https://github.com/bahlucas-devops/veu-suporte/discussions"><b>Discussions</b></a></td>
+    <td><b>A question, a tip or just a chat</b></td>
+    <td align="center"><a href="https://github.com/bahlucas-devops/veu-suporte/discussions"><img src="https://img.shields.io/badge/Discussions-6c5ce7?style=for-the-badge" alt="Discussions"></a></td>
   </tr>
   <tr>
     <td align="center">📋</td>
-    <td><b>Ver apps que já funcionam</b> · See apps that already work · Ver apps que ya funcionan</td>
-    <td><a href="https://github.com/bahlucas-devops/veu-suporte/blob/main/COMPATIBILIDADE.md"><b>Apps compatíveis · Compatible apps · Apps compatibles</b></a></td>
+    <td><b>See which apps already work</b><br><sub>Built automatically from compatibility reports.</sub></td>
+    <td align="center"><a href="https://github.com/bahlucas-devops/veu-suporte/blob/main/COMPATIBILIDADE.md"><img src="https://img.shields.io/badge/Compatible%20apps-0ea5e9?style=for-the-badge" alt="Compatible apps"></a></td>
   </tr>
   <tr>
     <td align="center">🔑</td>
-    <td><b>Licença, pagamento, conta</b> · License, payment, account · Licencia, pago, cuenta</td>
-    <td><a href="https://dash.veuprivacidade.com.br"><b>Painel do cliente · Customer area · Panel</b></a></td>
+    <td><b>License, payment or account</b><br><sub>Private matters are handled in the customer area, never here.</sub></td>
+    <td align="center"><a href="https://dash.veuprivacidade.com.br"><img src="https://img.shields.io/badge/Customer%20area-16161d?style=for-the-badge" alt="Customer area"></a></td>
   </tr>
 </table>
 
 > [!WARNING]
-> **Nunca publique chave de licença, e-mail, CPF ou dados pessoais — esta página é pública. Se escapar, o robô apaga sozinho.**
-> Never post your license key, e-mail or personal data — this page is public.
-> Nunca publiques tu clave de licencia ni datos personales — esta página es pública.
+> **Never post your license key, e-mail or personal data. This page is public.** If something slips through, the bot removes it.
+
+## ✅ Before you open a report
+
+1. **Update first.** Many problems are already fixed in the [latest release](https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest). App and Zygisk must be on the same version.
+2. **Search.** Someone may have reported it already: add a 👍 there instead of opening a new one.
+3. **Bring details.** Véu version, phone and Android version, root (Magisk, KernelSU, APatch) and LSPosed build. A screenshot or the Véu Autoteste summary helps a lot.
+
+## 🛟 How it works
+
+| | |
+|:-:|---|
+| **1** | Pick the right form and submit. You can write in English, Portuguese or Spanish, and we reply in the language you choose. |
+| **2** | A bot labels it, flags duplicates and checks your version. |
+| **3** | We triage it. You get notified right here on every update, and the issue closes itself when the fix ships. |
+| **4** | Add 👍 to what matters to you: the most-voted requests go first. |
+
+## 🔗 Links
+
+- 📦 **Download:** [Véu on the LSPosed module repository](https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest)
+- 🌐 **Website and plans:** [veuprivacidade.com.br](https://veuprivacidade.com.br)
+- 👤 **Customer area:** [dash.veuprivacidade.com.br](https://dash.veuprivacidade.com.br)
+- 🔒 **Security issue?** Don't open a public issue. [Report it privately](https://github.com/bahlucas-devops/veu-suporte/security/advisories/new).
+
+<p align="right"><a href="#top">⬆</a></p>
 
 ---
 
-## ⭐ Por que reportar importa · Why it matters · Por qué importa
+<a id="português"></a>
 
-|  | 🇧🇷 Português | 🇺🇸 English | 🇪🇸 Español |
-|---|---|---|---|
-| 👀 | **Lemos tudo.** Cada relato é triado e vira tarefa. | **We read everything.** Every report is triaged and tracked. | **Leemos todo.** Cada reporte se tria y se registra. |
-| 🔔 | Você é **avisado aqui mesmo** a cada atualização do seu caso. | You're **notified right here** on every update to your case. | Te **avisamos aquí mismo** en cada actualización. |
-| 👍 | Os pedidos com mais votos **furam a fila**. Vote no que você quer! | The most-upvoted requests **jump the queue**. Vote for yours! | Lo más votado **salta la cola**. ¡Vota por lo tuyo! |
-| 📱 | Cada relato de compatibilidade **ajuda toda a comunidade**. | Each compatibility report **helps the whole community**. | Cada reporte de compatibilidad **ayuda a toda la comunidad**. |
-| ⚡ | Correções **saem rápido** — releases nascem de relatos como o seu. | Fixes **ship fast** — releases are born from reports like yours. | Las correcciones **salen rápido** — gracias a reportes como el tuyo. |
+<details>
+<summary><b>🇧🇷 Português</b></summary>
+
+### 🧭 Do que você precisa?
+
+| | | |
+|:-:|---|---|
+| 🐞 | **Algo quebrou** | [Reportar bug](https://github.com/bahlucas-devops/veu-suporte/issues/new?template=1-bug_report.yml) |
+| ✨ | **Tenho uma ideia** | [Pedir funcionalidade](https://github.com/bahlucas-devops/veu-suporte/issues/new?template=2-feature_request.yml) |
+| 📱 | **Um app detecta o root ou quebra** | [Compatibilidade de app](https://github.com/bahlucas-devops/veu-suporte/issues/new?template=3-app_compat.yml) |
+| 🛠️ | **Travei na instalação** | [Ajuda com instalação](https://github.com/bahlucas-devops/veu-suporte/issues/new?template=4-install_help.yml) |
+| 💬 | **Dúvida ou conversa** | [Discussions](https://github.com/bahlucas-devops/veu-suporte/discussions) |
+| 📋 | **Apps que já funcionam** | [Apps compatíveis](https://github.com/bahlucas-devops/veu-suporte/blob/main/COMPATIBILIDADE.md) |
+| 🔑 | **Licença, pagamento, conta** | [Área do cliente](https://dash.veuprivacidade.com.br) |
+
+> [!WARNING]
+> **Nunca publique chave de licença, e-mail, CPF ou dados pessoais. Esta página é pública.** Se escapar, o robô apaga sozinho.
+
+**Antes de abrir:** atualize para a [versão mais recente](https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest) (app e Zygisk na mesma versão), procure se já existe um relato igual (dê 👍 nele) e traga os detalhes: versão do Véu, aparelho e Android, root e LSPosed. Print ou o resumo do Véu Autoteste ajudam muito.
+
+**Como funciona:** você escolhe o formulário e envia; o robô etiqueta e confere a versão; a gente tria e você é avisado aqui mesmo a cada atualização. Quando a correção sai, o relato fecha sozinho. Os pedidos com mais 👍 saem primeiro.
+
+</details>
+
+<a id="español"></a>
+
+<details>
+<summary><b>🇪🇸 Español</b></summary>
+
+### 🧭 ¿Qué necesitas?
+
+| | | |
+|:-:|---|---|
+| 🐞 | **Algo se rompió** | [Reportar error](https://github.com/bahlucas-devops/veu-suporte/issues/new?template=1-bug_report.yml) |
+| ✨ | **Tengo una idea** | [Solicitar función](https://github.com/bahlucas-devops/veu-suporte/issues/new?template=2-feature_request.yml) |
+| 📱 | **Una app detecta root o falla** | [Compatibilidad de apps](https://github.com/bahlucas-devops/veu-suporte/issues/new?template=3-app_compat.yml) |
+| 🛠️ | **Me trabé instalando** | [Ayuda con la instalación](https://github.com/bahlucas-devops/veu-suporte/issues/new?template=4-install_help.yml) |
+| 💬 | **Duda o charla** | [Discussions](https://github.com/bahlucas-devops/veu-suporte/discussions) |
+| 📋 | **Apps que ya funcionan** | [Apps compatibles](https://github.com/bahlucas-devops/veu-suporte/blob/main/COMPATIBILIDADE.md) |
+| 🔑 | **Licencia, pago, cuenta** | [Área del cliente](https://dash.veuprivacidade.com.br) |
+
+> [!WARNING]
+> **Nunca publiques tu clave de licencia, e-mail ni datos personales. Esta página es pública.** Si se escapa algo, el bot lo borra.
+
+**Antes de abrir:** actualiza a la [última versión](https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest) (app y Zygisk en la misma versión), busca si ya existe un reporte igual (dale 👍) y trae los detalles: versión de Véu, teléfono y Android, root y LSPosed. Una captura o el resumen de Véu Autoteste ayudan mucho.
+
+**Cómo funciona:** eliges el formulario y envías; el bot etiqueta y revisa la versión; lo revisamos y te avisamos aquí en cada actualización. Cuando sale la corrección, el reporte se cierra solo. Lo más votado con 👍 sale primero.
+
+</details>
 
 ---
 
-## 🛟 Como funciona · How it works · Cómo funciona
-
-| | 🇧🇷 | 🇺🇸 | 🇪🇸 |
-|---|---|---|---|
-| **1** | Escolha o modelo certo e envie. | Pick the right template and submit. | Elige la plantilla y envía. |
-| **2** | O robô organiza, etiqueta e evita duplicados. | A bot sorts, labels and de-dupes it. | Un bot organiza, etiqueta y evita duplicados. |
-| **3** | Acompanhe aqui e dê 👍 — isso define a prioridade. | Follow here and add 👍 — that sets the priority. | Sigue aquí y pon 👍 — eso marca la prioridad. |
-
-<p align="center"><sub>Use o Véu para proteger a sua própria privacidade e dentro das regras de cada serviço. · Use Véu to protect your own privacy and within each service's rules. · Usa Véu para proteger tu privacidad y dentro de las reglas de cada servicio.</sub></p>
+<p align="center"><sub>Use Véu to protect your own privacy and follow the rules of each service you use.<br>Use o Véu para proteger a sua própria privacidade · Usa Véu para proteger tu privacidad</sub></p>

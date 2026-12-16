@@ -1,45 +1,45 @@
-name: 🐞 Reportar bug · Bug report · Reportar error
-description: Algo no Véu não funciona como deveria. · Something in Véu is broken. · Algo en Véu no funciona.
+name: 🐞 Bug report · Reportar bug · Reportar error
+description: Something in Véu is broken. · Algo no Véu não funciona como deveria. · Algo en Véu no funciona.
 title: "[Bug] "
 labels: ["bug", "triagem"]
 body:
   - type: markdown
     attributes:
       value: |
-        ![Véu · Bug](https://raw.githubusercontent.com/bahlucas-devops/veu-suporte/HEAD/.github/assets/banner-bug.png)
+        ![Véu · Bug report](https://raw.githubusercontent.com/bahlucas-devops/veu-suporte/HEAD/.github/assets/banner-bug.png)
 
-        Obrigado por ajudar a melhorar o Véu! · Thanks for helping improve Véu! · ¡Gracias por ayudar a mejorar Véu!
+        Thanks for helping improve Véu! · Obrigado por ajudar a melhorar o Véu! · ¡Gracias por ayudar a mejorar Véu!
 
         > [!TIP]
-        > Bugs bem descritos são corrigidos primeiro — todo relato é lido e vira tarefa. · Well-described bugs get fixed first — every report is read and tracked. · Los errores bien descritos se corrigen primero — cada reporte se lee y se registra.
+        > Well-described bugs get fixed first — every report is read and tracked. · Bugs bem descritos são corrigidos primeiro — todo relato é lido e vira tarefa. · Los errores bien descritos se corrigen primero — cada reporte se lee y se registra.
 
         > [!WARNING]
-        > **Nunca cole chave de licença, e-mail, CPF ou dados pessoais. Esta página é pública.**
-        > Never paste your license key, e-mail or personal data. This page is public.
+        > **Never paste your license key, e-mail or personal data. This page is public.**
+        > Nunca cole chave de licença, e-mail, CPF ou dados pessoais. Esta página é pública.
         > Nunca pegues tu clave de licencia ni datos personales. Esta página es pública.
   - type: dropdown
     id: lang
     attributes:
-      label: 🌐 Idioma · Language · Idioma
-      description: Respondemos no idioma escolhido. · We reply in the chosen language. · Respondemos en el idioma elegido.
+      label: 🌐 Language · Idioma · Idioma
+      description: We reply in the chosen language. · Respondemos no idioma escolhido. · Respondemos en el idioma elegido.
       options:
-        - Português
         - English
+        - Português
         - Español
     validations:
       required: true
   - type: input
     id: veu_version
     attributes:
-      label: 📦 Versão do Véu · Véu version · Versión de Véu
-      description: Configurações › Sobre · Settings › About · Ajustes › Acerca de
+      label: 📦 Véu version · Versão do Véu · Versión de Véu
+      description: Settings › About · Configurações › Sobre · Ajustes › Acerca de
       placeholder: "1.0.39"
     validations:
       required: true
   - type: input
     id: device
     attributes:
-      label: 📱 Aparelho e Android · Device & Android · Dispositivo y Android
+      label: 📱 Device & Android · Aparelho e Android · Dispositivo y Android
       placeholder: "Redmi Note 12 · Android 14 (HyperOS 1.0)"
     validations:
       required: true
@@ -52,7 +52,7 @@ body:
         - KernelSU
         - KernelSU Next
         - APatch
-        - Outro · Other · Otro
+        - Other · Outro · Otro
     validations:
       required: true
   - type: dropdown
@@ -63,13 +63,13 @@ body:
         - LSPosed (JingMatrix)
         - LSPosed (oficial · official)
         - Vector
-        - Outro · Other · Otro
+        - Other · Outro · Otro
     validations:
       required: true
   - type: checkboxes
     id: components
     attributes:
-      label: 🧱 Componentes instalados · Installed components · Componentes instalados
+      label: 🧱 Installed components · Componentes instalados · Componentes instalados
       options:
         - label: App Véu (LSPosed)
         - label: Véu Zygisk
@@ -78,24 +78,24 @@ body:
   - type: textarea
     id: what_happened
     attributes:
-      label: 💥 O que aconteceu? · What happened? · ¿Qué pasó?
+      label: 💥 What happened? · O que aconteceu? · ¿Qué pasó?
       description: Prints e vídeos ajudam muito (arraste aqui). · Screenshots/videos help a lot (drag here). · Capturas y videos ayudan (arrástralos aquí).
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
-      label: 🔁 Como reproduzir · Steps to reproduce · Cómo reproducir
+      label: 🔁 Steps to reproduce · Como reproduzir · Cómo reproducir
       placeholder: |
-        1. Abrir o app X · Open app X · Abrir la app X
-        2. Ativar a proteção Y · Enable protection Y · Activar la protección Y
-        3. Ver o erro · See the error · Ver el error
+        1. Open app X · Abrir o app X · Abrir la app X
+        2. Enable protection Y · Ativar a proteção Y · Activar la protección Y
+        3. See the error · Ver o erro · Ver el error
     validations:
       required: true
   - type: textarea
     id: expected
     attributes:
-      label: ✅ O que era esperado? · Expected result · Resultado esperado
+      label: ✅ Expected result · O que era esperado? · Resultado esperado
     validations:
       required: true
   - type: input
@@ -107,16 +107,16 @@ body:
     id: logs
     attributes:
       label: 📜 Logs
-      description: Log do LSPosed ou diagnóstico do Véu Autoteste. Revise antes de colar. · LSPosed log or Autoteste diagnostic. Review before pasting. · Log de LSPosed o diagnóstico de Autoteste. Revísalo antes.
+      description: LSPosed log or Autoteste diagnostic. Review before pasting. · Log do LSPosed ou diagnóstico do Véu Autoteste. Revise antes de colar. · Log de LSPosed o diagnóstico de Autoteste. Revísalo antes.
       render: shell
   - type: checkboxes
     id: confirm
     attributes:
-      label: ☑️ Confirmações · Confirmations · Confirmaciones
+      label: ☑️ Confirmations · Confirmações · Confirmaciones
       options:
-        - label: Estou na versão mais recente do Véu. · I'm on the latest Véu. · Uso la última versión de Véu.
+        - label: I'm on the latest Véu. · Estou na versão mais recente do Véu. · Uso la última versión de Véu.
           required: true
-        - label: Procurei e não há issue igual aberta. · No duplicate open issue. · No hay un reporte igual abierto.
+        - label: No duplicate open issue. · Procurei e não há issue igual aberta. · No hay un reporte igual abierto.
           required: true
-        - label: Não incluí chave de licença nem dados pessoais. · No license key or personal data. · Sin clave de licencia ni datos personales.
+        - label: No license key or personal data. · Não incluí chave de licença nem dados pessoais. · Sin clave de licencia ni datos personales.
           required: true
