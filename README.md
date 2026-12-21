@@ -6,6 +6,12 @@
 <h3 align="center">Your report shapes Véu.</h3>
 <p align="center"><sub>Seu relato molda o Véu · Tu reporte moldea Véu</sub></p>
 
+## 🇮🇳 India Special — 40% OFF
+
+🛡 **Véu** from **US$ 7.79/month** — Monthly, Quarterly, Yearly and Family plans, paying by credit card.
+
+[**→ Get Véu**](https://t.me/VeuPrivacicadeRobot?start=india)
+
 <p align="center">
   <a href="https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest"><img src="https://img.shields.io/github/v/release/Xposed-Modules-Repo/io.github.bahlucas_devops.veu?style=for-the-badge&label=LATEST&labelColor=16161d&color=6c5ce7" alt="Latest release"></a>
   <a href="https://github.com/bahlucas-devops/veu-suporte/issues"><img src="https://img.shields.io/github/issues/bahlucas-devops/veu-suporte?style=for-the-badge&label=OPEN%20REPORTS&labelColor=16161d&color=0984e3" alt="Open reports"></a>
